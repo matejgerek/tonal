@@ -1,0 +1,4 @@
+module TonalDSP {
+    header "TonalDSP.h"
+    export *
+}
