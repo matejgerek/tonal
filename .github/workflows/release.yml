@@ -1,0 +1,19 @@
+name: Release
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['**.md', 'LICENSE']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  release:
+    uses: matejgerek/hub/.github/workflows/release.yml@v1
+    with:
+      publish: ${{ github.event_name != 'pull_request' }}
+    permissions:
+      contents: write
+    secrets:
+      p12: ${{ secrets.HUB_SIGNING_P12 }}
+      password: ${{ secrets.HUB_SIGNING_PASSWORD }}
