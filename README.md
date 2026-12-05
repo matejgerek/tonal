@@ -22,3 +22,8 @@ Needs only the Xcode Command Line Tools:
 This installs `Tonal.app` into `~/Applications` and launches it. Allow **System Audio Recording** when asked.
 
 Tip: create a self-signed code signing certificate named `Tonal Local Signing` in your login keychain and `build.sh` will sign with it. That keeps the permission across rebuilds; without it, macOS asks again after every build.
+
+## Releases
+
+Every push to `main` is built and signed by GitHub Actions and published to [GitHub Releases](https://github.com/matejgerek/tonal/releases).
+The app is installed and kept up to date through [Hub](https://github.com/matejgerek/hub).
