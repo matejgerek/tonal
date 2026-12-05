@@ -320,6 +320,7 @@ final class AppModel {
             permission = new
             reconcile()
             updateIcon()
+            HubStatus.report()
         }
         permissionTimer?.invalidate()
         // While waiting for the user to flip the switch in System Settings, re-check gently.

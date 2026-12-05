@@ -25,6 +25,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             }
         }
 
+        HubStatus.start()
+
         // First launch: show where Tonal lives and ask for audio access.
         if !model.onboarded || CommandLine.arguments.contains("--show") {
             statusController.showPanel()
